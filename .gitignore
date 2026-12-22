@@ -1,0 +1,10 @@
+# built from data/download_data.py - too big for git
+retail.db
+data/online_retail.csv
+data/online_retail.zip
+data/*.xlsx
+
+# python
+__pycache__/
+*.pyc
+.DS_Store

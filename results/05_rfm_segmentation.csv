@@ -1,0 +1,9 @@
+segment,customers,pct_of_customers,avg_recency_days,avg_orders,avg_spend,segment_revenue,pct_of_revenue
+Champions,1006,23.2,13.0,10.7,5827.24,5862201.62,65.8
+Loyal customers,794,18.3,37.0,4.0,1789.2,1420621.83,15.9
+Cannot lose them,220,5.1,126.0,4.9,2552.29,561504.13,6.3
+At risk,429,9.9,160.0,2.6,773.99,332043.35,3.7
+Lost,1069,24.6,196.0,1.3,251.23,268567.57,3.0
+Hibernating,171,3.9,187.0,1.0,1414.65,241905.1,2.7
+Potential loyalist,341,7.9,52.0,1.1,381.98,130254.87,1.5
+New / promising,308,7.1,18.0,1.3,306.2,94309.43,1.1

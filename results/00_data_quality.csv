@@ -1,0 +1,2 @@
+rows_total,invoices,customers,first_line,last_line,cancellation_rows,non_positive_qty_rows,zero_price_rows,guest_rows,guest_pct,missing_desc_rows,duplicate_line_rows,duplicate_pct,rows_kept,kept_pct
+541909,25900,4372,2010-12-01 08:26:00,2011-12-09 12:50:00,9288,1336,2517,135080,24.9,0,10684,1.97,397884,73.4

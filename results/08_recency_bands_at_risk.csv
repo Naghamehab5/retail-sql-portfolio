@@ -1,0 +1,5 @@
+recency_band,customers,pct_of_customers,lifetime_revenue,pct_of_revenue,avg_revenue,avg_orders,avg_days_since_last_order
+1. active (0-30 days),1628,37.5,6237842.63,70.0,3831.6,7.3,14.0
+2. cooling (31-90 days),1261,29.1,1638294.86,18.4,1299.2,3.1,56.0
+3. quiet (91-180 days),588,13.6,478857.73,5.4,814.38,2.4,133.0
+4. dormant (180+ days),861,19.8,556412.68,6.2,646.24,1.5,270.0
